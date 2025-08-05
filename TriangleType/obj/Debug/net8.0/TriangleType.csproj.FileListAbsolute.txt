@@ -1,0 +1,14 @@
+C:\Users\sefak\Downloads\c#try\dcit318-assignment1-1102063\TriangleType\bin\Debug\net8.0\TriangleType.exe
+C:\Users\sefak\Downloads\c#try\dcit318-assignment1-1102063\TriangleType\bin\Debug\net8.0\TriangleType.deps.json
+C:\Users\sefak\Downloads\c#try\dcit318-assignment1-1102063\TriangleType\bin\Debug\net8.0\TriangleType.runtimeconfig.json
+C:\Users\sefak\Downloads\c#try\dcit318-assignment1-1102063\TriangleType\bin\Debug\net8.0\TriangleType.dll
+C:\Users\sefak\Downloads\c#try\dcit318-assignment1-1102063\TriangleType\bin\Debug\net8.0\TriangleType.pdb
+C:\Users\sefak\Downloads\c#try\dcit318-assignment1-1102063\TriangleType\obj\Debug\net8.0\TriangleType.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sefak\Downloads\c#try\dcit318-assignment1-1102063\TriangleType\obj\Debug\net8.0\TriangleType.AssemblyInfoInputs.cache
+C:\Users\sefak\Downloads\c#try\dcit318-assignment1-1102063\TriangleType\obj\Debug\net8.0\TriangleType.AssemblyInfo.cs
+C:\Users\sefak\Downloads\c#try\dcit318-assignment1-1102063\TriangleType\obj\Debug\net8.0\TriangleType.csproj.CoreCompileInputs.cache
+C:\Users\sefak\Downloads\c#try\dcit318-assignment1-1102063\TriangleType\obj\Debug\net8.0\TriangleType.dll
+C:\Users\sefak\Downloads\c#try\dcit318-assignment1-1102063\TriangleType\obj\Debug\net8.0\refint\TriangleType.dll
+C:\Users\sefak\Downloads\c#try\dcit318-assignment1-1102063\TriangleType\obj\Debug\net8.0\TriangleType.pdb
+C:\Users\sefak\Downloads\c#try\dcit318-assignment1-1102063\TriangleType\obj\Debug\net8.0\TriangleType.genruntimeconfig.cache
+C:\Users\sefak\Downloads\c#try\dcit318-assignment1-1102063\TriangleType\obj\Debug\net8.0\ref\TriangleType.dll
